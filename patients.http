@@ -1,0 +1,42 @@
+### Crear paciente
+POST http://localhost:8080/api/patients
+Content-Type: application/json
+
+{
+  "firstName": "Ana",
+  "lastName": "García",
+  "email": "ana.garcia@example.com",
+  "phone": "600111222",
+  "birthDate": "1990-04-15"
+}
+
+### Listar pacientes
+GET http://localhost:8080/api/patients
+
+### Ver paciente 1
+GET http://localhost:8080/api/patients/1
+
+### Actualizar paciente 1
+PUT http://localhost:8080/api/patients/1
+Content-Type: application/json
+
+{
+  "firstName": "Ana María",
+  "lastName": "García",
+  "email": "ana.garcia@example.com",
+  "phone": "600999888",
+  "birthDate": "1990-04-15"
+}
+
+### Error de validación (debe dar 400)
+POST http://localhost:8080/api/patients
+Content-Type: application/json
+
+{
+  "firstName": "",
+  "lastName": "López",
+  "email": "esto-no-es-un-email"
+}
+
+### Borrar paciente 1
+DELETE http://localhost:8080/api/patients/1

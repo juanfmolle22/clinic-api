@@ -1,0 +1,23 @@
+package com.juanmollega.clinicapi.patient;
+
+import java.time.LocalDate;
+
+public record PatientResponse(
+        Long id,
+        String firstName,
+        String lastName,
+        String email,
+        String phone,
+        LocalDate birthDate
+) {
+    public static PatientResponse from(Patient patient) {
+        return new PatientResponse(
+                patient.getId(),
+                patient.getFirstName(),
+                patient.getLastName(),
+                patient.getEmail(),
+                patient.getPhone(),
+                patient.getBirthDate()
+        );
+    }
+}

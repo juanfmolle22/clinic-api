@@ -20,7 +20,7 @@ REST API for medical appointment management, built with Java 21 and Spring Boot.
 ## Roadmap
 - [x] Project setup + PostgreSQL connection
 - [x] Health endpoint
-- [ ] Patients and doctors CRUD
+- [x] Patients and doctors CRUD
 - [ ] Appointments with overlap validation
 - [ ] Global error handling
 - [ ] Unit and integration tests
